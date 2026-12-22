@@ -14,3 +14,7 @@
 <details> <summary>$\color{#494341}{\textsf{ㅤthanks toㅤ}}$ </summary> 
 
 <sub>[@title-town](https://github.com/title-town)ㅤ[@pt-players](https://github.com/pt-players)ㅤ[@pt-fashion](https://github.com/pt-fashion)ㅤ[@compliment-town](https://github.com/compliment-town)ㅤ[@pt-walk-of-fame](https://github.com/pt-walk-of-fame)ㅤ[@pt-hall-of-fans](https://github.com/pt-hall-of-fans)ㅤ𝖾𝗍𝖼.</details>
+
+</details>
+
+<sub><a href="https://flowtives.atabook.org/" target="_blank">新𝖻𝗈𝗈𝗄</a> $\small\color{#000000}{\textsf{ㅤ}}$<a href="https://rentry.co/blindfoldbrothrs" target="_blank">𝗆𝖺𝗍𝖼𝗁𝗂𝗇𝗀</a>
