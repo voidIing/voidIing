@@ -17,4 +17,4 @@
 
 </details>
 
-<sub><a href="https://flowtives.atabook.org/" target="_blank">新𝖻𝗈𝗈𝗄</a> $\small\color{#000000}{\textsf{ㅤ}}$<a href="https://rentry.co/blindfoldbrothrs" target="_blank">𝗆𝖺𝗍𝖼𝗁𝗂𝗇𝗀</a>
+<sub><a href="https://flowtives.atabook.org/" target="_blank">新𝖻𝗈𝗈𝗄</a> $\small\color{#000000}{\textsf{ㅤ}}$<a href="https://rentry.co/blindfoldbrothrs" target="_blank">𝗆𝖺𝗍𝖼𝗁𝗂𝗇𝗀</a> $\small\color{#000000}{\textsf{ㅤ}}$<a href="https://x.com/techling" target="_blank">twt</a>
